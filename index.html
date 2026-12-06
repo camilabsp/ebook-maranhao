@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conhecimentos Regionais do Maranhão | E-book</title>
+
+    <meta name="description"
+          content="Material digital de conhecimentos regionais do Maranhão para preparação ao Concurso Público Unificado do Maranhão.">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        :root {
+            --azul: #102B46;
+            --azul-claro: #193E60;
+            --verde: #059669;
+            --fundo: #F5F7FA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--fundo);
+            color: #172033;
+            margin: 0;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: var(--azul);
+            padding: 20px 0;
+        }
+
+        .navbar-brand {
+            color: white !important;
+            font-weight: 800;
+            font-size: 22px;
+            letter-spacing: .5px;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: linear-gradient(
+                135deg,
+                var(--azul),
+                var(--azul-claro)
+            );
+
+            color: white;
+            padding: 110px 20px;
+            text-align: center;
+        }
+
+        .tag {
+            background: rgba(255,255,255,.12);
+            padding: 10px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-weight: 800;
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            line-height: 1.2;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .hero p {
+            color: #DCE8F2;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 720px;
+            margin: 25px auto;
+        }
+
+        /* PREÇO */
+
+        .price {
+            font-size: 45px;
+            font-weight: 800;
+            color: #34D399;
+            margin-top: 8px;
+        }
+
+        /* BOTÃO */
+
+        .buy-container {
+            max-width: 420px;
+            margin: auto;
+        }
+
+        .btn-buy {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 10px;
+            background: var(--verde);
+            color: white;
+            font-size: 17px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: .2s;
+            box-shadow: 0 8px 20px rgba(0,0,0,.15);
+        }
+
+        a.btn-buy {
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .btn-buy:hover {
+            color: white;
+
+            background: #047857;
+            transform: translateY(-3px);
+        }
+
+        /* SEÇÕES */
+
+        .section {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            font-weight: 800;
+            color: var(--azul);
+        }
+
+        .section-subtitle {
+            color: #64748b;
+            margin-top: 12px;
+        }
+
+        /* CARDS */
+
+        .topic-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            height: 100%;
+            border: 1px solid #E5EAF0;
+            transition: .25s;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0,0,0,.07);
+        }
+
+        .topic-icon {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .topic-card h5 {
+            font-weight: 700;
+            color: var(--azul);
+        }
+
+        .topic-card p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        /* OFERTA */
+
+        .offer {
+            background: white;
+            border-radius: 20px;
+            padding: 45px;
+            box-shadow: 0 10px 35px rgba(0,0,0,.06);
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* PAGAMENTO */
+
+        .payment-info {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--azul);
+            color: #DCE8F2;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        footer small {
+            font-size: 12px;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 75px 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .price {
+                font-size: 38px;
+            }
+
+            .section {
+                padding: 55px 0;
+            }
+
+            .offer {
+                padding: 28px 20px;
+            }
+
+            .btn-buy {
+                font-size: 15px;
+                padding: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            MARANHÃO | CONCURSOS
+        </a>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <span class="tag">
+            MATERIAL DIGITAL PARA CONCURSOS
+        </span>
+
+        <h1>
+            Conhecimentos Regionais do Maranhão
+        </h1>
+
+        <p>
+            Prepare-se para o Concurso Público Unificado
+            do Maranhão com um material dedicado à história,
+            geografia, cultura e atualidades do nosso estado.
+        </p>
+
+        <div class="mt-4">
+
+            <span class="text-light">
+                Adquira seu material por apenas:
+            </span>
+
+            <div class="price">
+                R$ 29,90
+            </div>
+
+        </div>
+
+        <div class="buy-container mt-4">
+            <a href="#" class="btn-buy link-checkout">
+                QUERO MEU E-BOOK AGORA
+            </a>
+        </div>
+
+        <div class="payment-info text-light">
+            <span>🔒 Pagamento seguro</span>
+            <span>💳 Cartão de crédito</span>
+            <span>📱 Pix</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTEÚDO DO E-BOOK -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                O que você encontrará no material?
+            </h2>
+
+            <p class="section-subtitle">
+                Conheça os principais eixos de estudo abordados.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="topic-card">
+
+                    <div class="topic-icon">🏛️</div>
+
+                    <h5>História</h5>
+
+                    <p>
+                        Formação histórica e acontecimentos
+                        importantes do Maranhão.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="topic-card">
+
+                    <div class="topic-icon">🌎</div>
+
+                    <h5>Geografia</h5>
+
+                    <p>
+                        Território, características naturais,
+                        população e regiões maranhenses.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="topic-card">
+
+                    <div class="topic-icon">🎭</div>
+
+                    <h5>Cultura</h5>
+
+                    <p>
+                        Tradições, patrimônio histórico e
+                        manifestações culturais.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="topic-card">
+
+                    <div class="topic-icon">📰</div>
+
+                    <h5>Atualidades</h5>
+
+                    <p>
+                        Aspectos sociais, econômicos e
+                        acontecimentos contemporâneos.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OFERTA -->
+
+<section class="section pt-0">
+
+    <div class="container">
+
+        <div class="offer text-center">
+
+            <span class="badge text-bg-success mb-3">
+                ACESSO DIGITAL
+            </span>
+
+            <h2 class="section-title">
+                Invista na sua preparação!
+            </h2>
+
+            <p class="section-subtitle">
+                Tenha seu material de conhecimentos regionais
+                do Maranhão em PDF.
+            </p>
+
+            <div class="price mt-4">
+                R$ 29,90
+            </div>
+
+            <p class="text-secondary small mt-2">
+                Pagamento via Pix ou cartão de crédito.
+            </p>
+
+            <a href="#" class="btn-buy link-checkout mt-3">
+                COMPRAR MEU E-BOOK
+            </a>
+
+            <div class="mt-3 text-secondary small">
+                📩 Acesso enviado para o seu e-mail após a aprovação do pagamento.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RODAPÉ -->
+
+<footer>
+
+    <div class="container">
+
+        <p class="mb-2">
+            Conhecimentos Regionais do Maranhão
+        </p>
+
+        <small>
+            Material independente de preparação para concursos.
+            Não representa publicação oficial do governo.
+        </small>
+
+    </div>
+
+</footer>
+
+<script>
+    // =====================================================================
+    // COLE AQUI O LINK DE CHECKOUT DO SEU PRODUTO (Kiwify, Hotmart etc.)
+    // =====================================================================
+    const LINK_CHECKOUT = "https://COLE-AQUI-O-LINK-DO-CHECKOUT";
+
+    document.querySelectorAll(".link-checkout").forEach(function (botao) {
+        botao.href = LINK_CHECKOUT;
+    });
+</script>
+
+</body>
+</html>
